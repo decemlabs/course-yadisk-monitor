@@ -1,55 +1,6 @@
 {
-  "checked_at_utc": "2026-12-07T16:42:36+00:00",
+  "checked_at_utc": "2026-12-08T05:33:27+00:00",
   "first_run": false,
-  "has_changes": true,
-  "changes": [
-    {
-      "sheet": "Лист1",
-      "cell": "C47",
-      "old": "18.30-20.00",
-      "new": null
-    },
-    {
-      "sheet": "Лист1",
-      "cell": "C48",
-      "old": null,
-      "new": "18.30-20.00"
-    },
-    {
-      "sheet": "Лист1",
-      "cell": "D47",
-      "old": "Сюсин О.А.",
-      "new": null
-    },
-    {
-      "sheet": "Лист1",
-      "cell": "D48",
-      "old": null,
-      "new": "Сюсин О.А."
-    },
-    {
-      "sheet": "Лист1",
-      "cell": "E47",
-      "old": "2.4 Процедуры и функции (К)",
-      "new": null
-    },
-    {
-      "sheet": "Лист1",
-      "cell": "E48",
-      "old": null,
-      "new": "2.4 Процедуры и функции (К)"
-    },
-    {
-      "sheet": "Лист1",
-      "cell": "M47",
-      "old": 2,
-      "new": null
-    },
-    {
-      "sheet": "Лист1",
-      "cell": "M48",
-      "old": null,
-      "new": 2
-    }
-  ]
+  "has_changes": false,
+  "changes": []
 }
